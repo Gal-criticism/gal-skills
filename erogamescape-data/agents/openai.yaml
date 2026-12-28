@@ -1,0 +1,6 @@
+interface:
+  display_name: "ErogameScape 数据查询"
+  short_description: "通过 EGS SQL 表单获取和整理批评空间数据"
+  default_prompt: "Use $erogamescape-data to query, analyze, or export ErogameScape data."
+policy:
+  allow_implicit_invocation: true
